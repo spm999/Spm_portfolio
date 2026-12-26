@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surya Prakash Maurya — Games Development, Web + AI, Apps &amp; Emerging Tech</title>
+  <meta
+    name="description"
+    content="Portfolio of Surya Prakash Maurya — crafting real-time games, AI-native web platforms, mobile applications, and emerging technology systems."
+  />
+  <meta property="og:title" content="Surya Prakash Maurya — Creative Technologist &amp; Engineer" />
+  <meta
+    property="og:description"
+    content="Games Development · Web + AI Engineering · Mobile Apps &amp; Latest Technology."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f0f10" />
+
+  <!-- Editorial Type Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="Surya Prakash Maurya Home">
+        <span class="brand-mark">SPM<em>.</em></span>
+        <span class="brand-sub">Surya Prakash Maurya</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" style="list-style:none;">
+          <li><a href="#disciplines" class="nav-link" id="nav-disciplines">Disciplines</a></li>
+          <li><a href="#work" class="nav-link" id="nav-work">Work</a></li>
+          <li><a href="#lab" class="nav-link" id="nav-lab">Lab</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg id="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="header-cta" id="header-contact-cta">
+          Contact
+          <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M2 10L10 2M10 2H4M10 2V8" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#disciplines" class="mobile-nav-link">Disciplines <span>01</span></a></li>
+      <li><a href="#work" class="mobile-nav-link">Selected Work <span>02</span></a></li>
+      <li><a href="#lab" class="mobile-nav-link">Interactive Lab <span>03</span></a></li>
+      <li><a href="#about" class="mobile-nav-link">About <span>04</span></a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact <span>05</span></a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <span>Surya Prakash Maurya</span>
+      <span id="mobile-clock">IND · --:--</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <p class="hero-meta-line">
+              <span>Games Development</span>
+              <span class="sep">/</span>
+              <span>Web + AI</span>
+              <span class="sep">/</span>
+              <span>Apps &amp; Emerging Tech</span>
+            </p>
+            <h1 class="hero-title">
+              Surya Prakash
+              <span class="hero-surname">Maurya</span>
+            </h1>
+          </div>
+
+          <div class="hero-aside">
+            <p class="hero-desc">
+              Multidisciplinary engineer crafting real-time interactive worlds,
+              AI-native web platforms, and next-generation mobile applications
+              with architectural precision.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#work" class="btn-primary" id="hero-work-btn">
+                Selected Work
+                <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M2 10L10 2M10 2H4M10 2V8" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn-text" id="hero-contact-btn">Start a conversation</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-wrap">
+          <div class="hero-media" id="hero-media">
+            <img
+              src="assets/hero.jpg"
+              alt="Monolithic obsidian basalt sculpture illuminated by warm solar amber light"
+              id="hero-parallax-img"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-statusbar">
+            <span><strong>Focus</strong> — Interactive Systems &amp; Product Engineering</span>
+            <span><strong>Location</strong> — India · <span id="ist-clock">--:-- IST</span></span>
+            <a href="#disciplines" class="scroll-cue" id="scroll-down-cue">
+              Scroll to explore ↓
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disciplines Index -->
+    <section class="section" id="disciplines">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span>01</span> Core Disciplines</p>
+            <h2 class="section-title">Three practices,<br />one <span class="serif-italic">systems</span> mindset.</h2>
+          </div>
+          <p class="section-lead">
+            Whether authoring a shader pipeline, orchestrating a reasoning agent, or
+            shipping a native interface, performance and clarity remain inseparable.
+          </p>
+        </div>
+
+        <ul class="disciplines-list" id="disciplines-list">
+          <!-- Discipline 01 -->
+          <li class="discipline-item is-open reveal">
+            <button
+              type="button"
+              class="discipline-trigger"
+              aria-expanded="true"
+              aria-controls="disc-panel-1"
+              id="disc-btn-1"
+            >
+              <span class="discipline-num">01</span>
+              <span class="discipline-name">Games Development</span>
+              <span class="discipline-summary">Real-time 3D worlds, gameplay systems, custom shaders, and frame-budget engineering.</span>
+              <span class="discipline-icon" aria-hidden="true"></span>
+            </button>
+            <div class="discipline-panel" id="disc-panel-1">
+              <div class="discipline-panel-inner">
+                <div class="discipline-content">
+                  <div class="discipline-desc-block">
+                    <p>
+                      Designing responsive game loops, atmospheric environments, and scalable
+                      technical architectures from initial greybox prototype through release
+                      optimization. Focused on tactile player feel, procedural world tooling,
+                      and clean C++ / C# codebases that run smoothly across targets.
+                    </p>
+                  </div>
+                  <div class="discipline-meta-block">
+                    <div>
+                      <h3 class="meta-heading">Capabilities</h3>
+                      <ul class="meta-list">
+                        <li>Gameplay &amp; physics systems</li>
+                        <li>Custom HLSL / GLSL shaders</li>
+                        <li>Procedural level &amp; asset tooling</li>
+                        <li>Profiling &amp; 60+ FPS optimization</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="meta-heading">Core Stack</h3>
+                      <ul class="meta-list">
+                        <li>Unreal Engine 5 / C++</li>
+                        <li>Unity / C# &amp; Godot</li>
+                        <li>Blender &amp; Technical Art</li>
+                        <li>Multiplayer &amp; State Sync</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Discipline 02 -->
+          <li class="discipline-item reveal">
+            <button
+              type="button"
+              class="discipline-trigger"
+              aria-expanded="false"
+              aria-controls="disc-panel-2"
+              id="disc-btn-2"
+            >
+              <span class="discipline-num">02</span>
+              <span class="discipline-name">Web + AI Engineering</span>
+              <span class="discipline-summary">Full-stack platforms, agentic workflows, streaming UX, and WebGL experiences.</span>
+              <span class="discipline-icon" aria-hidden="true"></span>
+            </button>
+            <div class="discipline-panel" id="disc-panel-2">
+              <div class="discipline-panel-inner">
+                <div class="discipline-content">
+                  <div class="discipline-desc-block">
+                    <p>
+                      Building fast, production-grade web products paired with practical AI
+                      capabilities — from semantic retrieval and multi-model orchestration to
+                      structured tool calling and real-time collaborative interfaces designed
+                      for human clarity rather than novelty.
+                    </p>
+                  </div>
+                  <div class="discipline-meta-block">
+                    <div>
+                      <h3 class="meta-heading">Capabilities</h3>
+                      <ul class="meta-list">
+                        <li>AI agents, RAG &amp; eval pipelines</li>
+                        <li>Full-stack TypeScript web apps</li>
+                        <li>Real-time streaming interfaces</li>
+                        <li>Creative WebGL / Three.js sites</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="meta-heading">Core Stack</h3>
+                      <ul class="meta-list">
+                        <li>React / Next.js / TypeScript</li>
+                        <li>Python / FastAPI / Node.js</li>
+                        <li>LLM APIs &amp; Vector Databases</li>
+                        <li>PostgreSQL / Edge Deployments</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Discipline 03 -->
+          <li class="discipline-item reveal">
+            <button
+              type="button"
+              class="discipline-trigger"
+              aria-expanded="false"
+              aria-controls="disc-panel-3"
+              id="disc-btn-3"
+            >
+              <span class="discipline-num">03</span>
+              <span class="discipline-name">Apps &amp; Emerging Tech</span>
+              <span class="discipline-summary">Cross-platform mobile apps, on-device AI, spatial computing, and modern cloud systems.</span>
+              <span class="discipline-icon" aria-hidden="true"></span>
+            </button>
+            <div class="discipline-panel" id="disc-panel-3">
+              <div class="discipline-panel-inner">
+                <div class="discipline-content">
+                  <div class="discipline-desc-block">
+                    <p>
+                      Translating cutting-edge research into dependable consumer and developer
+                      applications across iOS, Android, desktop, and spatial environments.
+                      Emphasis on offline-first reliability, fluid native motion, and privacy-first
+                      edge inference.
+                    </p>
+                  </div>
+                  <div class="discipline-meta-block">
+                    <div>
+                      <h3 class="meta-heading">Capabilities</h3>
+                      <ul class="meta-list">
+                        <li>Cross-platform iOS &amp; Android apps</li>
+                        <li>On-device ML &amp; computer vision</li>
+                        <li>AR / Spatial Computing prototypes</li>
+                        <li>Low-latency WebRTC &amp; APIs</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="meta-heading">Core Stack</h3>
+                      <ul class="meta-list">
+                        <li>Flutter / Dart &amp; React Native</li>
+                        <li>Swift / Kotlin Integrations</li>
+                        <li>ONNX / TensorFlow Lite / CoreML</li>
+                        <li>WebGPU, Docker &amp; Cloud CI/CD</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Selected Work Showcase -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span>02</span> Selected Work</p>
+            <h2 class="section-title">Featured <span class="serif-italic">systems</span><br />&amp; prototypes.</h2>
+          </div>
+          <p class="section-lead">
+            A curated cross-section spanning game engineering, AI-native software, mobile
+            product craft, and real-time shader research. Select any piece to inspect the architecture.
+          </p>
+        </div>
+
+        <div class="work-controls reveal" role="tablist" aria-label="Filter projects by discipline">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" id="filter-all">All</button>
+          <button type="button" class="filter-btn" data-filter="games" role="tab" aria-selected="false" id="filter-games">Games Dev</button>
+          <button type="button" class="filter-btn" data-filter="web-ai" role="tab" aria-selected="false" id="filter-web-ai">Web + AI</button>
+          <button type="button" class="filter-btn" data-filter="apps-tech" role="tab" aria-selected="false" id="filter-apps-tech">Apps &amp; Tech</button>
+          <span class="work-count" id="work-count">04 / 04 Shown</span>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <button type="button" class="project-card reveal" data-category="games" data-project="solstice" id="project-solstice">
+            <div class="project-image-wrap">
+              <img
+                src="assets/game-dev.jpg"
+                alt="Monumental dark basalt canyon ruins bathed in amber volumetric sunlight"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+              <span class="project-open-indicator">Inspect Case Study ↗</span>
+            </div>
+            <div class="project-meta">
+              <span class="cat">Games Development</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">Solstice: Ash &amp; Echo</h3>
+            <p class="project-excerpt">
+              Atmospheric 3D exploration prototype pairing volumetric twilight shaders,
+              procedural ruin layouts, and fluid state-machine traversal.
+            </p>
+            <div class="project-stack">Unreal Engine 5 · C++ · HLSL · Procedural Tools</div>
+          </button>
+
+          <!-- Project 2 -->
+          <button type="button" class="project-card reveal" data-category="web-ai" data-project="aether" id="project-aether">
+            <div class="project-image-wrap">
+              <img
+                src="assets/web-ai.jpg"
+                alt="Minimalist matte black display showing smooth warm amber harmonic waves"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+              <span class="project-open-indicator">Inspect Case Study ↗</span>
+            </div>
+            <div class="project-meta">
+              <span class="cat">Web + AI Engineering</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">Aether Workbench</h3>
+            <p class="project-excerpt">
+              Multi-model AI workspace uniting streaming reasoning, citation-grounded
+              retrieval, and structured tool execution inside a calm spatial UI.
+            </p>
+            <div class="project-stack">Next.js · TypeScript · Python · RAG &amp; Agents</div>
+          </button>
+
+          <!-- Project 3 -->
+          <button type="button" class="project-card reveal" data-category="apps-tech" data-project="kinetix" id="project-kinetix">
+            <div class="project-image-wrap">
+              <img
+                src="assets/app-tech.jpg"
+                alt="Matte black titanium smartphone beside a smoked-glass spatial optical prism"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+              <span class="project-open-indicator">Inspect Case Study ↗</span>
+            </div>
+            <div class="project-meta">
+              <span class="cat">Apps &amp; Latest Tech</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">Kinetix Spatial Companion</h3>
+            <p class="project-excerpt">
+              Cross-platform mobile application combining on-device vision inference,
+              offline-first synchronization, and 120Hz gesture-driven ergonomics.
+            </p>
+            <div class="project-stack">Flutter · ONNX Edge AI · Local-First Sync · AR</div>
+          </button>
+
+          <!-- Project 4 -->
+          <button type="button" class="project-card reveal" data-category="apps-tech web-ai" data-project="helios" id="project-helios">
+            <div class="project-image-wrap">
+              <img
+                src="assets/spatial-lab.jpg"
+                alt="Sculptural golden amber light caustics reflected across dark concrete and water"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+              <span class="project-open-indicator">Inspect Case Study ↗</span>
+            </div>
+            <div class="project-meta">
+              <span class="cat">Emerging Tech · Shaders</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">Helios Light Engine</h3>
+            <p class="project-excerpt">
+              Real-time WebGPU and optical caustic study investigating interference curves,
+              audio-reactive ray-marching, and GPU compute efficiency in the browser.
+            </p>
+            <div class="project-stack">WebGPU · WGSL / GLSL · TypeScript · Creative Coding</div>
+          </button>
+        </div>
+
+        <p class="work-footnote">
+          * Showcase concepts &amp; architecture templates — swap in your live URLs, repositories, and screenshots directly inside <code>script.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Shader / Field Study Lab -->
+    <section class="lab-band" id="lab">
+      <div class="container">
+        <div class="lab-header reveal">
+          <div>
+            <p class="section-eyebrow"><span>03</span> Interactive Study</p>
+            <h2 class="section-title" style="font-size: clamp(1.75rem, 3.2vw, 2.5rem);">
+              Solar <span class="serif-italic">Vector</span> Field
+            </h2>
+          </div>
+
+          <div class="lab-controls" role="group" aria-label="Simulation modes">
+            <button type="button" class="lab-mode-btn is-active" data-mode="flow" id="lab-mode-flow">Harmonic Arcs</button>
+            <button type="button" class="lab-mode-btn" data-mode="orbit" id="lab-mode-orbit">Orbital Rings</button>
+            <button type="button" class="lab-mode-btn" data-mode="caustics" id="lab-mode-caustics">Light Caustics</button>
+            <button type="button" class="lab-mode-btn" id="lab-toggle-pause" aria-pressed="false">Pause</button>
+          </div>
+        </div>
+
+        <div class="canvas-stage reveal">
+          <canvas id="solar-canvas" aria-label="Interactive real-time light curve simulation responding to pointer movement"></canvas>
+          <div class="canvas-caption">
+            <span>Move pointer across canvas to bend light field</span>
+            <span id="canvas-readout">60 FPS · Procedural 2D</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Process -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span>04</span> Practice &amp; Philosophy</p>
+            <h2 class="section-title">Craft meets <span class="serif-italic">engineering</span>.</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="about-statement">
+              Great digital products feel effortless — whether rendering a misty canyon at
+              sixty frames per second, answering a complex query with grounded precision, or
+              responding instantly to a thumb gesture.
+            </p>
+          </div>
+          <div class="about-prose reveal">
+            <p>
+              I am <strong>Surya Prakash Maurya</strong>, a developer and creative technologist
+              working across games development, AI-integrated web engineering, and modern
+              application architecture. My focus is bridging ambitious visual craft with
+              disciplined systems design.
+            </p>
+            <p>
+              Instead of treating game engines, web stacks, artificial intelligence, and
+              mobile platforms as isolated silos, I combine ideas across disciplines — bringing
+              real-time interactivity to the browser, clean product thinking to games, and
+              edge intelligence to everyday devices.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-strip">
+          <div class="reveal">
+            <p class="process-step-num">01 — Discover</p>
+            <h3 class="process-step-title">Frame the System</h3>
+            <p class="process-step-desc">Define player or user intent, hard technical constraints, and the simplest architecture that scales cleanly.</p>
+          </div>
+          <div class="reveal">
+            <p class="process-step-num">02 — Prototype</p>
+            <h3 class="process-step-title">Validate Early</h3>
+            <p class="process-step-desc">Build interactive vertical slices and rapid AI/UX experiments to test feel, latency, and real utility.</p>
+          </div>
+          <div class="reveal">
+            <p class="process-step-num">03 — Architect</p>
+            <h3 class="process-step-title">Engineer for Longevity</h3>
+            <p class="process-step-desc">Write typed, modular, maintainable systems with thoughtful error handling, profiling, and security.</p>
+          </div>
+          <div class="reveal">
+            <p class="process-step-num">04 — Ship</p>
+            <h3 class="process-step-title">Polish &amp; Deliver</h3>
+            <p class="process-step-desc">Refine motion, typography, frame pacing, and edge deployment pipelines ready for global users.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="section-eyebrow"><span>05</span> Get in Touch</p>
+            <h2 class="contact-headline">Let's build something <span class="serif-italic">lasting</span>.</h2>
+            <p class="contact-copy">
+              Open to collaborations across game development, AI-native web engineering,
+              mobile applications, and technical prototyping. Reach out directly or send a brief below.
+            </p>
+
+            <div class="direct-contact-list">
+              <div class="direct-row">
+                <span class="direct-label">Email</span>
+                <div style="display:flex; align-items:center; gap:0.75rem;">
+                  <a href="mailto:surya@example.com" class="direct-value" id="email-link">surya@example.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-email="surya@example.com">Copy</button>
+                </div>
+              </div>
+              <div class="direct-row">
+                <span class="direct-label">GitHub</span>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="direct-value">github.com/your-handle ↗</a>
+              </div>
+              <div class="direct-row">
+                <span class="direct-label">LinkedIn</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="direct-value">linkedin.com/in/your-handle ↗</a>
+              </div>
+              <div class="direct-row">
+                <span class="direct-label">Availability</span>
+                <span class="direct-value" style="color: var(--accent);">Open to select projects</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="field">
+              <label for="contact-topic">Discipline</label>
+              <input type="text" id="contact-topic" name="topic" placeholder="Games Dev, Web + AI, Mobile App, Consulting…" />
+            </div>
+            <div class="field">
+              <label for="contact-message">Project Brief</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Share a short overview of what you're building and your timeline." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" id="contact-submit-btn">
+                Send Message
+                <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M2 10L10 2M10 2H4M10 2V8" />
+                </svg>
+              </button>
+              <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2026 Surya Prakash Maurya. Built cleanly for zero-cost static hosting.</span>
+          <div class="footer-links">
+            <a href="#top">Back to top ↑</a>
+            <a href="#disciplines">Disciplines</a>
+            <a href="#work">Work</a>
+            <a href="#lab">Lab</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-topbar">
+        <span class="modal-kicker" id="modal-kicker">Case Study</span>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close case study">Close [ESC]</button>
+      </div>
+      <div class="modal-hero">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+
+        <div class="modal-specs" id="modal-specs"></div>
+
+        <div class="modal-columns">
+          <div>
+            <h4>Concept &amp; Challenge</h4>
+            <p id="modal-challenge"></p>
+          </div>
+          <div>
+            <h4>Technical Highlights</h4>
+            <ul id="modal-highlights"></ul>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <div class="modal-nav-btns">
+            <button type="button" class="modal-nav-btn" id="modal-prev-btn">← Previous</button>
+            <button type="button" class="modal-nav-btn" id="modal-next-btn">Next →</button>
+          </div>
+          <a href="#contact" class="btn-primary" id="modal-inquire-btn">
+            Discuss Similar Work
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M2 10L10 2M10 2H4M10 2V8" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
