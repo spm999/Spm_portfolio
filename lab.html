@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Lab &amp; R&amp;D — Surya Prakash Maurya</title>
+  <meta
+    name="description"
+    content="Interactive procedural vector field study, WebGPU shader experiments, AI retrieval notes, and edge-ML prototypes by Surya Prakash Maurya."
+  />
+  <meta name="theme-color" content="#0f0f10" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111113'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23f3f0ea'%3ES%3Ctspan fill='%23ee8a38'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="lab">
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Surya Prakash Maurya Home">
+        <span class="brand-mark">SPM<em>.</em></span>
+        <span class="brand-sub">Surya Prakash Maurya</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="work.html" class="nav-link">Work</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="lab.html" class="nav-link">Lab</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" title="Switch theme">
+          <svg id="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+        </button>
+        <a href="contact.html" class="header-cta">Contact ↗</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home <span>01</span></a></li>
+      <li><a href="work.html" class="mobile-nav-link">Work &amp; Metrics <span>02</span></a></li>
+      <li><a href="about.html" class="mobile-nav-link">About &amp; Stack <span>03</span></a></li>
+      <li><a href="lab.html" class="mobile-nav-link">Interactive Lab <span>04</span></a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact <span>05</span></a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <span>Surya Prakash Maurya</span>
+      <span data-ist-clock>--:-- IST</span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Lab &amp; R&amp;D</span>
+        </nav>
+        <div class="page-hero-grid">
+          <h1 class="page-title">Interactive <span class="serif-italic">lab</span><br />&amp; studies.</h1>
+          <p class="page-subtitle">
+            Ongoing experiments in procedural lighting, real-time shaders, retrieval
+            evaluation, and quantized on-device machine learning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab-band" style="border-top:none;">
+      <div class="container">
+        <div class="lab-header">
+          <div>
+            <p class="section-eyebrow"><span>EXP-01</span> Live Simulation</p>
+            <h2 class="section-title" style="font-size:clamp(1.75rem,3vw,2.4rem);">Solar <span class="serif-italic">Vector</span> Field</h2>
+          </div>
+          <div class="lab-controls" role="group" aria-label="Simulation modes">
+            <button type="button" class="lab-mode-btn is-active" data-mode="flow">Harmonic Arcs</button>
+            <button type="button" class="lab-mode-btn" data-mode="orbit">Orbital Rings</button>
+            <button type="button" class="lab-mode-btn" data-mode="caustics">Light Caustics</button>
+            <button type="button" class="lab-mode-btn" id="lab-toggle-pause" aria-pressed="false">Pause</button>
+          </div>
+        </div>
+
+        <div class="canvas-stage is-tall">
+          <canvas id="solar-canvas" aria-label="Interactive Solar Vector Field simulation"></canvas>
+          <div class="canvas-caption">
+            <span>Move pointer across canvas to bend light field</span>
+            <span id="canvas-readout">Procedural 2D</span>
+          </div>
+        </div>
+
+        <div class="lab-sliders">
+          <label class="slider-control" for="lab-speed">
+            Speed
+            <input type="range" id="lab-speed" min="0.2" max="2.6" step="0.1" value="1" />
+          </label>
+          <label class="slider-control" for="lab-density">
+            Density
+            <input type="range" id="lab-density" min="10" max="40" step="2" value="22" />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span>02</span> Research Log</p>
+            <h2 class="section-title">Selected <span class="serif-italic">experiments</span>.</h2>
+          </div>
+          <p class="section-lead">Concise prototypes and benchmarks exploring emerging techniques before integrating them into production apps.</p>
+        </div>
+        <ul class="experiments-list" id="experiments-list"></ul>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner reveal">
+        <h2 class="cta-headline">Interested in custom <span class="serif-italic">R&amp;D</span>?</h2>
+        <a href="contact.html" class="btn-primary">Start a Prototype Sprint ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Surya Prakash Maurya. Hosted free on GitHub Pages.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/spm999" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
